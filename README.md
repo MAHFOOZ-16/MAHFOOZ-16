@@ -45,9 +45,6 @@ I am a Computer Science graduate with hands on experience across cybersecurity, 
   <li><b>MSc Thesis, Blekinge Institute of Technology (company-supervised by Volvo Construction Equipment)</b><br/>
   Developed a documentation-grounded AI troubleshooting prototype using RAG and FAISS. In an evaluation of 20 representative maintenance questions, the assistant answered 18 correctly. The two remaining cases highlighted the need for better clarification. <a href="https://www.diva-portal.org/smash/get/diva2:2014435/FULLTEXT01.pdf#page=59">Read the thesis evaluation</a>.</li>
 
-  <li><b>Artificial Intelligence Internship at PwC</b><br/>
-  Developed Python classification models and data-driven solutions that improved decision accuracy by 30%.</li>
-
   <li><b>Cyber Security Internship at Entersoft Labs</b><br/>
   Worked on web application testing, SIEM monitoring, firewall and IDS/IPS configuration and network traffic analysis.</li>
 
@@ -56,6 +53,11 @@ I am a Computer Science graduate with hands on experience across cybersecurity, 
 
   <li><b>Freelancing</b><br/>
   Designed and developed portfolio websites and software solutions for clients turning ideas into polished and usable products.</li>
+</ul>
+
+<h3 align="left">Training:</h3>
+<ul>
+  <li><b>PwC Switzerland Digital Intelligence Job Simulation (Forage)</b> — September 2024. Completed virtual exercises in data analysis and Python classification modelling.</li>
 </ul>
 
 <h3 align="left">Languages and Tools:</h3>
