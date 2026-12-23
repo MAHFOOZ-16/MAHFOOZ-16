@@ -4,7 +4,7 @@
   </a>
 </p>
 
-*Last updated:* `2026-04-17`
+*Last updated:* `2026-12-23`
 
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=MAHFOOZ-16&label=Profile%20views&color=0e75b6&style=flat" alt="MAHFOOZ-16" />
 </p>
 
-- Computer Science graduate based in Sweden
+- MSc in Computer Science (BTH), based in Malmö, Sweden
 - I work across cybersecurity, AI and machine learning, computer vision, backend systems, cloud deployment and full stack development
 - I also do freelancing where I build portfolio websites and software solutions for clients
 - Portfolio: [ahmedmahfoozalikhan.me](https://www.ahmedmahfoozalikhan.me/)
@@ -42,8 +42,8 @@ I am a Computer Science graduate with hands on experience across cybersecurity, 
 
 <h3 align="left">Experience Highlights:</h3>
 <ul>
-  <li><b>AI Master Thesis at Volvo Construction Equipment</b><br/>
-  Built a multimodal AI framework using RAG, PostgreSQL, FAISS and guided workflows to reduce downtime by 20%, improve diagnostic accuracy by 34% and reduce technician intervention by 27%.</li>
+  <li><b>MSc Thesis, Blekinge Institute of Technology (company-supervised by Volvo Construction Equipment)</b><br/>
+  Developed a documentation-grounded AI troubleshooting prototype using RAG and FAISS. In an evaluation of 20 representative maintenance questions, the assistant answered 18 correctly. The two remaining cases highlighted the need for better clarification. <a href="https://www.diva-portal.org/smash/get/diva2:2014435/FULLTEXT01.pdf#page=59">Read the thesis evaluation</a>.</li>
 
   <li><b>Artificial Intelligence Internship at PwC</b><br/>
   Developed Python classification models and data-driven solutions that improved decision accuracy by 30%.</li>
