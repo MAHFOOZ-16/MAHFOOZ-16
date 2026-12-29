@@ -40,6 +40,14 @@
 I am a Computer Science graduate with hands on experience across cybersecurity, AI and machine learning, backend systems, cloud deployment and full stack development. I build practical systems that improve workflows, support better decision making and solve real problems. My work ranges from AI research and RAG-based applications to multimodal systems, deployment pipelines and freelance client projects.
 </p>
 
+<h3 align="left">Commit Activity:</h3>
+<p align="left">
+Most of my current work is in private company repositories, so it does not appear in the GitHub graph. This calendar shows my commits per day, as of 29 December 2026.
+</p>
+<p align="left">
+  <img src="./commit-activity.svg" alt="Commit calendar: 159 commits on 55 days, 14 September to 29 December 2026" width="100%" />
+</p>
+
 <h3 align="left">Experience Highlights:</h3>
 <ul>
   <li><b>MSc Thesis, Blekinge Institute of Technology (company-supervised by Volvo Construction Equipment)</b><br/>
