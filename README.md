@@ -42,10 +42,10 @@ I am a Computer Science graduate with hands on experience across cybersecurity, 
 
 <h3 align="left">Commit Activity:</h3>
 <p align="left">
-Most of my current work is in private company repositories, so it does not appear in the GitHub graph. This calendar shows my commits per day, as of 29 December 2026.
+Most of my current work is in private company repositories, so it does not appear in the GitHub graph. This calendar shows my commits per day.
 </p>
 <p align="left">
-  <img src="./commit-activity.svg" alt="Commit calendar: 159 commits on 55 days, 14 September to 29 December 2026" width="100%" />
+  <img src="./commit-activity.svg" alt="Calendar of my commits per day" width="100%" />
 </p>
 
 <h3 align="left">Experience Highlights:</h3>
