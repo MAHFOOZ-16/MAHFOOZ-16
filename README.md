@@ -50,6 +50,9 @@ Most of my current work is in private company repositories, so it does not appea
 
 <h3 align="left">Experience Highlights:</h3>
 <ul>
+  <li><b>Viti Science</b> (current)<br/>
+  Full stack and AI development, including the company website, computer vision and retrieval-augmented generation (RAG).</li>
+
   <li><b>MSc Thesis, Blekinge Institute of Technology (company-supervised by Volvo Construction Equipment)</b><br/>
   Developed a documentation-grounded AI troubleshooting prototype using RAG and FAISS. In an evaluation of 20 representative maintenance questions, the assistant answered 18 correctly. The two remaining cases highlighted the need for better clarification. <a href="https://www.diva-portal.org/smash/get/diva2:2014435/FULLTEXT01.pdf#page=59">Read the thesis evaluation</a>.</li>
 
@@ -59,13 +62,11 @@ Most of my current work is in private company repositories, so it does not appea
   <li><b>Full Stack Web Development Internship at IIT Kanpur</b><br/>
   Built APIs with Node.js, Express.js and MongoDB, deployed containerized applications and improved application reliability and performance.</li>
 
+  <li><b>PwC Switzerland Digital Intelligence Job Simulation (Forage)</b>, September 2024<br/>
+  Completed virtual exercises in data analysis and Python classification modelling.</li>
+
   <li><b>Freelancing</b><br/>
   Designed and developed portfolio websites and software solutions for clients turning ideas into polished and usable products.</li>
-</ul>
-
-<h3 align="left">Training:</h3>
-<ul>
-  <li><b>PwC Switzerland Digital Intelligence Job Simulation (Forage)</b> — September 2024. Completed virtual exercises in data analysis and Python classification modelling.</li>
 </ul>
 
 <h3 align="left">Languages and Tools:</h3>
